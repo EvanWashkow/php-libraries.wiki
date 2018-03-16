@@ -2,6 +2,6 @@
 
 PHP libraries was created to allow rapid, scalable development in PHP. It adds object-oriented libraries similar to Java and C#.
 
-In this wiki, I do my best to cover the main highlights of the various libraries. However, maintaining an exhaustive list of every feature as well as subsequent updates is unrealistic, and will not happen. Rather, my premise is that you are a competent developer, and that you are able to read code yourself. I strive to write clear, meaningful code that explains itself at first glance without any documentation.  Even so, the code is well-documented, so it should be easy to understand.
+In this wiki, I do my best to highlight certain main features as well cover the more complex areas of the various libraries. However, maintaining an exhaustive list of every feature as well as subsequent updates is unrealistic, and will not happen. Rather, my premise is that you are a competent developer, and that you are able to read code yourself. I strive to write clear, meaningful code that explains itself at first glance without any documentation.  Even so, the code is well-documented, furthering its readability.
 
 Each wiki page reflects either the class / namespace structure of each library, relative to the `PHP` namespace.
