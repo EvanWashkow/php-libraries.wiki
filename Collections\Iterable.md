@@ -5,17 +5,20 @@
 Defines a structure that can be iterated over.
 
 
-## Methods
-
 There are only (and probably ever) two:
 
-### `construct( array $entries )`
+## `construct()`
 
-Takes in the array of entries to be looped over
+Parameters:
+1. `array $entries`: The array of entries to be looped over
 
-### `loop( callback $function, &...$args )`
+## `loop()`
 
-Invokes the callback function for every item in the array, passing, in order:
+Parameters:
+1. `callback $function`: The callback function to invoke for each item in the array, passing to it the index, value, and `...$args`
+2. `&...$args`: The parameters to pass to the callback function in addition to the index and value
+
+`callback $function` parameters:
 1. The index
 2. The value
 3. Arbitrary parameter #1
