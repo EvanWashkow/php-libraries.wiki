@@ -1,6 +1,9 @@
-## Introduction
-
 `\PHP\Collections\Dictionary`
+
+https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/Dictionary.php
+
+
+## Introduction
 
 Similar to a Java / C# `Dictionary`. Stores multiple entries in an unordered list, where the value is stored at the provided index (or key), "mapping" the value to that index. This also enforces strict typing (if desired to do so), ensuring every index and value is of, or derived from, its specified, corresponding type.
 
