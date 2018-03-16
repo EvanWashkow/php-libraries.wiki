@@ -7,6 +7,6 @@ Similar to a Java / C# `Dictionary`. Stores multiple entries in an unordered lis
 
 ## Methods
 
-### loop()
+### `loop()`
 
 See [Iterable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CIterable#loop-callback-function-args-)
