@@ -1,0 +1,1 @@
+Collections are a categorization of objects wrapping internal arrays, that provide methods to operate on them.
