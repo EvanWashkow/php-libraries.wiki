@@ -7,6 +7,16 @@ Similar to a Java / C# `List`. Stores multiple entries in sequential order, star
 Sidenote: I would have named this `List`, had I been able to. However, `List` is a reserved keyword in PHP, and it could not be used.
 
 
+## `getIndexOf()`
+
+Search for, and return, the index of the specified value or -1 if that value does not exist.
+
+Parameters:
+1. `$value`: The value to search, and get the index, for
+2. `int $offset = 0`: The index at which to start searching
+3. `bool $isReverseSearch = false`: Search from the end of the sequence
+
+
 ## `loop()`
 
 See [Iterable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CIterable#loop)
