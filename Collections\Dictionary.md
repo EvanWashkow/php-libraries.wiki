@@ -15,4 +15,4 @@ By specifying either type, it forces every entry to be of, or derived from, that
 
 ## `loop()`
 
-See [Iterable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CIterable#loop-callback-function-args-)
+See [Iterable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CIterable#loop)
