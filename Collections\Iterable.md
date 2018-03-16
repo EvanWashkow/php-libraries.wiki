@@ -22,6 +22,8 @@ Invokes the callback function for every item in the array, passing, in order:
 4. Arbitrary parameter #2
 5. etc.
 
+To pass the "arbitrary parameter" to the callback function, simply list them, in order, after the function definition (see the Example below).
+
 To exit the loop early, simply return a non-`null` value
 
 
