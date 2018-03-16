@@ -1,6 +1,9 @@
-## Introduction
-
 `\PHP\Collections\Sequence`
+
+https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/Sequence.php
+
+
+## Introduction
 
 Similar to a Java / C# `List`. Stores multiple entries in sequential order, starting at index 0 and incrementing from there for each additional entry. This also enforces strict typing (if desired to do so), ensuring every value is of, or derived from, the type.
 
