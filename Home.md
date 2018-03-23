@@ -10,6 +10,9 @@ Each wiki page reflects either the class / namespace structure of each library, 
 ## Coding Practices
 
 1. Strict typing
-    1. Return values: do not return `null`, return a strict type where at all possible.
+    1. Function parameters: always specify the parameter type expected, where at all possible.
+        1. Prevents the system from reaching an invalid state
+        2. More secure: prevents corrupted / malicious data from being injected into variables.
+    2. Return values: do not return `null`, return a strict type where at all possible.
         1. `null` introduces mixed types that pop up at random, introducing lurking, hard-to-track bugs since there is not a single point of failure.
         2. Handling `null` is the same as handling Exceptions, but with less information as to what went wrong.
