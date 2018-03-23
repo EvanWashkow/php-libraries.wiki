@@ -5,3 +5,11 @@ PHP libraries was created to allow rapid, scalable development in PHP. It adds o
 In this wiki, I do my best to highlight certain main features as well cover the more complex areas of the various libraries. However, maintaining an exhaustive list of every feature as well as subsequent updates is unrealistic, and will not happen. Rather, my premise is that you are a competent developer, and that you are able to read code yourself. I strive to write clear, meaningful code that explains itself at first glance without any documentation.  Even so, the code is well-documented, furthering its readability.
 
 Each wiki page reflects either the class / namespace structure of each library, relative to the `PHP` namespace.
+
+
+## Coding Practices
+
+1. Strict typing
+    1. Return values: do not return `null`, return a strict type where at all possible.
+        1. `null` introduces mixed types that pop up at random, introducing lurking, hard-to-track bugs.
+        2. Handling `null` is the same as handling Exceptions, but with less information as to what went wrong.
