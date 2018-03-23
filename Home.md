@@ -11,5 +11,5 @@ Each wiki page reflects either the class / namespace structure of each library, 
 
 1. Strict typing
     1. Return values: do not return `null`, return a strict type where at all possible.
-        1. `null` introduces mixed types that pop up at random, introducing lurking, hard-to-track bugs.
+        1. `null` introduces mixed types that pop up at random, introducing lurking, hard-to-track bugs since there is not a single point of failure.
         2. Handling `null` is the same as handling Exceptions, but with less information as to what went wrong.
