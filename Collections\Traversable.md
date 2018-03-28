@@ -1,6 +1,6 @@
-`\PHP\Collections\Iterable`
+`\PHP\Collections\Traversable`
 
-https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/Iterable.php
+https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/Traversable.php
 
 
 ## Introduction
@@ -36,9 +36,9 @@ To exit the loop early, simply return a non-`null` value
 ## Examples:
 
 ```
-$iterable = new Iterable( [ 'little bo peep', 'bill', 'joe', 'sheep', 'susan', 'mountain rushmore' ] );
+$traversable = new Traversable( [ 'little bo peep', 'bill', 'joe', 'sheep', 'susan', 'mountain rushmore' ] );
 $longestName = '';
-$sheepIndex  = $iterable->loop( function( $index, $value, &$longestName ) {
+$sheepIndex  = $traversable->loop( function( $index, $value, &$longestName ) {
     if ( strlen( $longestName ) < strlen( $value )) {
         $longestName = $value;
     }
