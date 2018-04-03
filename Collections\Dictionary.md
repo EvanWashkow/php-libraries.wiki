@@ -18,4 +18,4 @@ By specifying either type, it forces every entry to be of, or derived from, that
 
 ## `loop()`
 
-See [Iterable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CIterable#loop)
+See [Traversable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CTraversable#loop)
