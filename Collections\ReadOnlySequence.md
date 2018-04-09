@@ -1,6 +1,6 @@
 `\PHP\Collections\Sequence\ReadOnlySequence`
 
-https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/Sequence/ReadOnlySequence.php
+https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/ReadOnlySequence.php
 
 
 ## Introduction
