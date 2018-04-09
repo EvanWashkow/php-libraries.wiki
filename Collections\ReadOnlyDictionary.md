@@ -1,6 +1,6 @@
-`\PHP\Collections\Dictionary\ReadOnlyDictionary`
+`\PHP\Collections\ReadOnlyDictionary`
 
-https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/Dictionary/ReadOnlyDictionary.php
+https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/ReadOnlyDictionary.php
 
 ## Introduction
 
