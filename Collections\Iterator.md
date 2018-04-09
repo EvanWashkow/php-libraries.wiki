@@ -1,19 +1,11 @@
-`\PHP\Collections\Traversable`
+`\PHP\Collections\Iterator`
 
-https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/Traversable.php
+https://github.com/EvanWashkow/php-libraries/blob/master/PHP/Collections/Iterator.php
 
 
 ## Introduction
 
 Defines a structure that can be iterated over.
-
-
-There are only (and probably ever) two:
-
-## `construct()`
-
-Parameters:
-1. `array $entries`: The array of entries to be looped over
 
 ## `loop()`
 
@@ -36,9 +28,18 @@ To exit the loop early, simply return a non-`null` value
 ## Examples:
 
 ```
-$traversable = new Traversable( [ 'little bo peep', 'bill', 'joe', 'sheep', 'susan', 'mountain rushmore' ] );
+// Any derivative of Iterator can be used: Sequence as an example
+$iterator = new Sequence( 'string' );
+$iterator->add( 'little bo peep' );
+$iterator->add( 'bill' );
+$iterator->add( 'joe' );
+$iterator->add( 'sheep' );
+$iterator->add( 'susan' );
+$iterator->add( 'mountain rushmore' );
+
+// Loop until "sheep" is found, returning longest name until that point
 $longestName = '';
-$sheepIndex  = $traversable->loop( function( $index, $value, &$longestName ) {
+$sheepIndex  = $iterable->loop( function( $index, $value, &$longestName ) {
     if ( strlen( $longestName ) < strlen( $value )) {
         $longestName = $value;
     }
