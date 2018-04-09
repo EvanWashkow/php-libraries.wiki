@@ -23,3 +23,12 @@ Parameters:
 ## `loop()`
 
 See [Iterable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CIterator#loop)
+
+
+## `slice()`
+
+Parameters:
+1. `$startingKey`: Starting key (inclusive)
+2. `$count`: Number of items to copy
+
+As you may notice, this differs from the de-facto implementation (see Java's `List` and JavaScript's `Array`), which has a `$startingKey` (inclusive) and an `$endingKey` (exclusive). The problem with that implementation is that it is impossible to access the last element of the list, without specifying an invalid index past the end of the array, which is really bad to start encouraging users to do. Hence, using `$count` to specify the number of entries to copy.
