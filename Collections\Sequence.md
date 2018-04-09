@@ -10,9 +10,9 @@ Similar to a Java / C# `List`. Stores multiple entries in sequential order, star
 Sidenote: I would have named this `List`, had I been able to. However, `List` is a reserved keyword in PHP, and it could not be used.
 
 
-## `getIndexOf()`
+## `getKeyOf()`
 
-Search for, and return, the index of the specified value or -1 if that value does not exist.
+Search for, and return, the key of the specified value or -1 if that value does not exist.
 
 Parameters:
 1. `$value`: The value to search, and get the index, for
