@@ -22,4 +22,4 @@ Parameters:
 
 ## `loop()`
 
-See [Traversable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CTraversable#loop)
+See [Iterable->loop()](https://github.com/EvanWashkow/php-libraries/wiki/Collections%5CIterator#loop)
