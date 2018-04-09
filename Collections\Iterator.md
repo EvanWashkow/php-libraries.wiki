@@ -10,11 +10,11 @@ Defines a structure that can be iterated over.
 ## `loop()`
 
 Parameters:
-1. `callback $function`: The callback function to invoke for each item in the array, passing to it the index, value, and `...$args`
-2. `&...$args`: The parameters to pass to the callback function in addition to the index and value
+1. `callback $function`: The callback function to invoke for each item in the array, passing to it the key, value, and `...$args`
+2. `&...$args`: The parameters to pass to the callback function in addition to the key and value
 
 `callback $function` parameters:
-1. The index
+1. The key
 2. The value
 3. Arbitrary parameter #1
 4. Arbitrary parameter #2
@@ -39,15 +39,15 @@ $iterator->add( 'mountain rushmore' );
 
 // Loop until "sheep" is found, returning longest name until that point
 $longestName = '';
-$sheepIndex  = $iterable->loop( function( $index, $value, &$longestName ) {
+$sheepKey  = $iterable->loop( function( $key, $value, &$longestName ) {
     if ( strlen( $longestName ) < strlen( $value )) {
         $longestName = $value;
     }
     if ( 'sheep' === $value ) {
-        return $index;
+        return $key;
     }
 }, $longestName );
 
 error_log( $longestName ); // 'little bo peep'
-error_log( $sheepIndex );  // 3
+error_log( $sheepKey );  // 3
 ```
