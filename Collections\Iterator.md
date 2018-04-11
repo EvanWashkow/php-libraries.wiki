@@ -25,7 +25,7 @@ Parameters:
 
 ### `break` the loop
 
-To `break` the loop, return a non-`null` value from the callback function
+To `break` the loop, return a non-`null` value from the callback function. This value will also be returned by `loop()`.
 
 
 ### Examples:
@@ -43,9 +43,13 @@ $iterator->add( 'mountain rushmore' );
 // Loop until "sheep" is found, returning longest name until that point
 $longestName = '';
 $sheepKey  = $iterable->loop( function( $key, $value, &$longestName ) {
+
+    // For kicks and giggles along the way, see who has the longest name
     if ( strlen( $longestName ) < strlen( $value )) {
         $longestName = $value;
     }
+
+    // Break the loop. We found the sheep!
     if ( 'sheep' === $value ) {
         return $key;
     }
