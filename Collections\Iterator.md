@@ -16,16 +16,19 @@ Parameters:
 `callback $function` parameters:
 1. The key
 2. The value
-3. Arbitrary parameter #1
-4. Arbitrary parameter #2
+3. `$args[ 0 ]`
+4. `$args[ 1 ]`
 5. etc.
 
-To pass "arbitrary parameters" to the callback function, simply list them, in order, after the function definition (see the Example below).
-
-To exit the loop early, simply return a non-`null` value
+**IMPORTANT** Prefer the `loop()` function to `foreach()`. PHP's Iterator interface does not work properly in nested `foreach()` loops. This is because PHP passes objects by reference, not by value. Thereby, when the inner loop executes, it is not operating on its own copy of the Iterator object, but on the same copy as the outer loop. This causes the inside loop to reset and increment the outer loop's cursor, since they are one and the same. When the inner loop finishes executing, the outer loop also exits since its cursor is now at an invalid position. The `loop()` function fixes this issue entirely by restoring the outer loop's cursor position after exiting the inner loop.
 
 
-## Examples:
+### `break` the loop
+
+To `break` the loop, return a non-`null` value from the callback function
+
+
+### Examples:
 
 ```
 // Any derivative of Iterator can be used: Sequence as an example
