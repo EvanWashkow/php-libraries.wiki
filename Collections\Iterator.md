@@ -34,7 +34,7 @@ $sequence->add( 'mountain rushmore' );
 
 // Loop until "sheep" is found, returning longest name until that point
 $longestName = '';
-$sheepKey  = $sequence->loop( function( $key, $value ) use ( &$longestName ) {
+$sheepKey    = $sequence->loop( function( $key, $value ) use ( &$longestName ) {
 
     // For kicks and giggles along the way, see who has the longest name
     if ( strlen( $longestName ) < strlen( $value )) {
