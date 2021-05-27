@@ -7,7 +7,7 @@ In this wiki, I do my best to highlight certain main features as well cover the 
 
 ## Directories
 
-Yes, I have two source directories. Kill me now. I was too eager (and probably arrogant) when I created the first one: `PHP\Libraries`. I have realized this mistake and am going to be iteratively migrating source to the new namespace `EvanWashkow\PHPLibraries`
+Yes, I have two source directories. Kill me now. I was too eager (and probably arrogant) when I created the first one: `PHP\Libraries`. I have realized this mistake and am going to be iteratively migrating source to the new namespace `EvanWashkow\PHPLibraries`.
 * `src`: `EvanWashkow\Libraries` source
 * `src-php`: `PHP\Libraries` source
 * `tests`: `EvanWashkow\Libraries\Tests` namespace containing tests for the corresponding source
